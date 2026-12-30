@@ -13,10 +13,21 @@ Joan has answered the phones at Harbor Heating for twenty-four years. She has te
 Joan, Dan, Greg, Mrs. Pell, Sunny and Harbor Heating are invented. The animation is original and the narrator's voice is synthetic.
 
 CHAPTERS
-@@CH@@
+0:00 The trainee
+0:36 The job
+1:29 The easy part
+2:13 A real address
+3:01 Tuesday, ten past ten
+3:54 Not in the manual
+4:36 The yellow notebook
+5:34 The storm
+6:35 Page seven
+7:32 Her price
 
 WHAT IT IS BASED ON
-See `research/ep012-topic.md` (S1-S3)
+[S1] Commonwealth Bank of Australia cut 45 customer service jobs after introducing a voice bot, then reversed the decision and said it had been a mistake: Bloomberg, 21 August 2025
+[S2] 35% of 4,000 knowledge workers in four countries said they hold back what they know for fear of being replaced: Adaptavist survey, reported by Fast Company, 2026
+[S3] About two thirds of companies that made AI-driven cuts had already started rehiring: Careerminds survey of 600 HR leaders, February 2026
 
 ## Tags
 ten days, animated short film, ai taking jobs, ai replacing jobs, trained my replacement, customer service, layoffs, gen z, boomers, short film, animation, animated story, whyforia
