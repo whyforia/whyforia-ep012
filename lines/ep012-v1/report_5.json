@@ -1,0 +1,206 @@
+[
+  {
+    "id": "a5",
+    "text": "Joan did. She'd read the email. She had ten days to teach a machine her job. On the tenth day, it would be the machine's job.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 7.67,
+        "words_heard": 1.0,
+        "heard": "Joan did. She'd read the email. She had ten days to teach a machine her job. On the tenth day, it would be the machine's job.",
+        "gen_s": 4.1
+      }
+    ]
+  },
+  {
+    "id": "b6",
+    "text": "Next to her sits Dan. He's twenty-four. He was hired to plug things in.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.47,
+        "words_heard": 0.867,
+        "heard": "Next to her sits Dan. He's 24. He was hired to plug things in",
+        "gen_s": 3.3
+      }
+    ]
+  },
+  {
+    "id": "c4",
+    "text": "It picked up on the first ring. It picked up at three in the morning. It spoke Spanish, Polish, and Vietnamese.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 6.73,
+        "words_heard": 1.0,
+        "heard": "It picked up on the first ring.  It picked up at three in the morning.  It spoke Spanish, Polish and Vietnamese.",
+        "gen_s": 3.6
+      }
+    ]
+  },
+  {
+    "id": "d3",
+    "text": "She said she'd trained the thing that took her job. Without knowing it.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.2,
+        "words_heard": 1.0,
+        "heard": "She said she'd trained the thing that took her job, without knowing it.",
+        "gen_s": 2.7
+      }
+    ]
+  },
+  {
+    "id": "e3",
+    "text": "Oh, I couldn't say. It might be. How's your sister?",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.4,
+        "words_heard": 1.0,
+        "heard": "Oh, I couldn't say. It might be. How's your sister?",
+        "gen_s": 3.1
+      }
+    ]
+  },
+  {
+    "id": "f0",
+    "text": "After that, she started to notice them. The things that weren't in the manual.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.2,
+        "words_heard": 1.0,
+        "heard": "After that, she started to notice them, the things that weren't in the manual.",
+        "gen_s": 2.7
+      }
+    ]
+  },
+  {
+    "id": "g1",
+    "text": "Joan, some of my calls end well, and the customers call back anyway. Am I missing something?",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 6.93,
+        "words_heard": 1.0,
+        "heard": "Joan, some of my calls end well and the customers call back anyway. Am I missing something?",
+        "gen_s": 3.7
+      }
+    ]
+  },
+  {
+    "id": "g9",
+    "text": "Can we scan it?",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 6.93,
+        "words_heard": 1.0,
+        "heard": "Can we scan it?  I can't see.",
+        "gen_s": 3.6
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 6.53,
+        "words_heard": 1.0,
+        "heard": "Can we scan it?",
+        "gen_s": 3.6
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 6.73,
+        "words_heard": 0.75,
+        "heard": "Can we scan?",
+        "gen_s": 3.6
+      }
+    ]
+  },
+  {
+    "id": "h5",
+    "text": "I'm sorry, I can't hear you. I'll end the call now.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.0,
+        "words_heard": 1.0,
+        "heard": "I'm sorry, I can't hear you. I'll end the call now.",
+        "gen_s": 2.2
+      }
+    ]
+  },
+  {
+    "id": "i0",
+    "text": "He drove there on his lunch break. He didn't know what he'd say. He took the soup.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.2,
+        "words_heard": 1.0,
+        "heard": "He drove there on his lunch break. He didn't know what he'd say. He took the soup.",
+        "gen_s": 2.7
+      }
+    ]
+  },
+  {
+    "id": "i8",
+    "text": "And it isn't only the bank. In twenty twenty-six, a survey asked six hundred HR managers who'd made cuts. Of the companies that cut jobs for AI, about two in three had already started hiring people again.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 11.93,
+        "words_heard": 0.868,
+        "heard": "And it isn't only the bank.  In 2026, a survey asked 600 HR managers who'd made cuts.  Of the companies that cut jobs for AI,  about two in three had already started hiring people again.",
+        "gen_s": 5.8
+      }
+    ]
+  },
+  {
+    "id": "j5",
+    "text": "Hold on. I'll get you Joan.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 3.87,
+        "words_heard": 1.0,
+        "heard": "Hold on. I'll get you Joan. I get you Joan",
+        "gen_s": 2.6
+      },
+      {
+        "seed": 111,
+        "ok": true,
+        "dur_s": 1.73,
+        "words_heard": 1.0,
+        "heard": "Hold on, I'll get you, Joan.",
+        "gen_s": 1.8
+      }
+    ]
+  }
+]
