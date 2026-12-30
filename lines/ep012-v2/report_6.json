@@ -1,0 +1,214 @@
+[
+  {
+    "id": "a6",
+    "text": "So this is the story of ten days. And of the one thing she decided not to teach it.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 5.07,
+        "words_heard": 1.0,
+        "heard": "So this is the story of ten days, and of the one thing she decided not to teach it.",
+        "gen_s": 4.4
+      }
+    ]
+  },
+  {
+    "id": "b7",
+    "text": "This month, he plugged in Sunny.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 2.47,
+        "words_heard": 1.0,
+        "heard": "This month he plugged in Sunny.",
+        "gen_s": 2.6
+      }
+    ]
+  },
+  {
+    "id": "c5",
+    "text": "It never sighed. Joan had been sighing since about two thousand and four.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": false,
+        "dur_s": 4.4,
+        "words_heard": 0.692,
+        "heard": "It never sighed. Joan had been sighing since about 2004.",
+        "gen_s": 3.6
+      },
+      {
+        "seed": 147,
+        "ok": false,
+        "dur_s": 4.4,
+        "words_heard": 0.692,
+        "heard": "It never sighed. Joan had been sighing since about 2004.",
+        "gen_s": 3.6
+      },
+      {
+        "seed": 247,
+        "ok": false,
+        "dur_s": 4.0,
+        "words_heard": 0.615,
+        "heard": "It never sighed. Joan had been signed since about 2004.",
+        "gen_s": 3.4
+      }
+    ]
+  },
+  {
+    "id": "d4",
+    "text": "Joan knew it. That's the difference. Joan was doing it with her eyes open, for ten working days.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 5.13,
+        "words_heard": 0.944,
+        "heard": "Joan knew it. That's the difference.  Joan was doing it with her eyes open for 10 working days.",
+        "gen_s": 4.0
+      }
+    ]
+  },
+  {
+    "id": "e4",
+    "text": "There's nothing wrong with Mrs. Pell's boiler. There never has been. It's the best boiler in the county.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 5.13,
+        "words_heard": 1.0,
+        "heard": "There's nothing wrong with Mrs Pell's boiler. There never has been, it's the best boiler  in the county.",
+        "gen_s": 4.1
+      }
+    ]
+  },
+  {
+    "id": "f1",
+    "text": "The man on Quarry Road who shouts. He shouts because he can't hear. You don't calm him down. You speak up.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 6.33,
+        "words_heard": 1.0,
+        "heard": "The man on Quarry Road who shouts, he shouts because he can't hear.  You don't calm him down, you speak up.",
+        "gen_s": 4.7
+      }
+    ]
+  },
+  {
+    "id": "g2",
+    "text": "It wasn't a trick. It really was asking. That made it worse.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 3.87,
+        "words_heard": 1.0,
+        "heard": "It wasn't a trick, it really was asking. That made it worse.",
+        "gen_s": 3.3
+      }
+    ]
+  },
+  {
+    "id": "g10",
+    "text": "No.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 0.8,
+        "words_heard": 1.0,
+        "heard": "No",
+        "gen_s": 1.9
+      }
+    ]
+  },
+  {
+    "id": "h6",
+    "text": "And on Tuesday, at ten past ten.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": false,
+        "dur_s": 2.6,
+        "words_heard": 0.714,
+        "heard": "and on Tuesday at 10 past 10.",
+        "gen_s": 2.7
+      },
+      {
+        "seed": 147,
+        "ok": false,
+        "dur_s": 2.33,
+        "words_heard": 0.714,
+        "heard": "and on Tuesday at 10 past 10.",
+        "gen_s": 2.6
+      },
+      {
+        "seed": 247,
+        "ok": false,
+        "dur_s": 2.73,
+        "words_heard": 0.714,
+        "heard": "and on Tuesday at 10 past 10.",
+        "gen_s": 2.8
+      }
+    ]
+  },
+  {
+    "id": "i1",
+    "text": "She was fine. She was in her coat, in her kitchen, by a perfect boiler.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 4.8,
+        "words_heard": 1.0,
+        "heard": "She was fine. She was in her coat, in her kitchen, by a perfect boiler.",
+        "gen_s": 3.9
+      }
+    ]
+  },
+  {
+    "id": "i9",
+    "text": "That isn't everybody. Some jobs didn't come back. And some things, the machine really does do better.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 6.07,
+        "words_heard": 1.0,
+        "heard": "That isn't everybody. Some jobs didn't come back. And some things the machine really does do better.",
+        "gen_s": 4.5
+      }
+    ]
+  },
+  {
+    "id": "j6",
+    "text": "On the shelf there's a yellow notebook. Dan is on page twenty-three. He's writing it now.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 5.93,
+        "words_heard": 0.882,
+        "heard": "On the shelf, there's a yellow notebook. Dan is on page 23. He's writing it now.",
+        "gen_s": 4.4
+      }
+    ]
+  }
+]
