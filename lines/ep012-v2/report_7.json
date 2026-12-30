@@ -1,0 +1,198 @@
+[
+  {
+    "id": "b0",
+    "text": "Joan answers the phone for a heating company, in a town where winter lasts five months.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 5.07,
+        "words_heard": 1.0,
+        "heard": "Joan answers the phone for a heating company, in a town where winter lasts five months.",
+        "gen_s": 4.7
+      }
+    ]
+  },
+  {
+    "id": "b8",
+    "text": "I didn't know it was for you, Joan. I swear. They said it was for the weekends.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 5.8,
+        "words_heard": 1.0,
+        "heard": "I didn't know it was for you, Joan.  I swear, they said it was for the weekends.",
+        "gen_s": 5.1
+      }
+    ]
+  },
+  {
+    "id": "c6",
+    "text": "On day three, it took two hundred calls. Joan's best day, ever, was ninety-one.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": false,
+        "dur_s": 5.33,
+        "words_heard": 0.667,
+        "heard": "On day three, it took 200 calls.  Jones' best day ever was 91.",
+        "gen_s": 4.9
+      },
+      {
+        "seed": 147,
+        "ok": false,
+        "dur_s": 5.07,
+        "words_heard": 0.733,
+        "heard": "On day three, it took 200 calls.  Joan's best day ever was 91.",
+        "gen_s": 5.7
+      },
+      {
+        "seed": 247,
+        "ok": false,
+        "dur_s": 5.2,
+        "words_heard": 0.667,
+        "heard": "On day three, it took 200 calls.  Jones' best day ever was 91.",
+        "gen_s": 4.8
+      }
+    ]
+  },
+  {
+    "id": "d5",
+    "text": "And if you're thinking, just don't teach it. Well. A third of office workers in one survey said they're already holding something back.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 7.8,
+        "words_heard": 1.0,
+        "heard": "And if you're thinking, just don't teach it, well...  A third of office workers in one survey said they're already holding something back.",
+        "gen_s": 6.3
+      }
+    ]
+  },
+  {
+    "id": "e5",
+    "text": "They talked for eleven minutes. About a sister. About a bus that had changed its number. About soup.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 6.53,
+        "words_heard": 0.944,
+        "heard": "They talked for 11 minutes about a sister about a bus that had changed its number about soup",
+        "gen_s": 5.6
+      }
+    ]
+  },
+  {
+    "id": "f2",
+    "text": "The girl who whispers, because the baby's finally asleep. You whisper back.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 4.53,
+        "words_heard": 1.0,
+        "heard": "The girl who whispers because the baby's finally asleep you whisper back",
+        "gen_s": 4.4
+      }
+    ]
+  },
+  {
+    "id": "g3",
+    "text": "Don't. It's yours. It's the only thing they haven't got.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 5.07,
+        "words_heard": 1.0,
+        "heard": "Don't. It's yours. It's the only thing they haven't got.",
+        "gen_s": 4.7
+      }
+    ]
+  },
+  {
+    "id": "g11",
+    "text": "She washed her mug. She took the plant. Twenty-four years fitted in one box, with room for the plant.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 5.8,
+        "words_heard": 0.9,
+        "heard": "She washed her mug, she took the plant, 24 years fitted in one box with room for the plant.",
+        "gen_s": 5.2
+      }
+    ]
+  },
+  {
+    "id": "h7",
+    "text": "Hello, dear. It's the boiler again.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 3.53,
+        "words_heard": 1.0,
+        "heard": "Hello, dear. It's the Boiler again.",
+        "gen_s": 3.8
+      }
+    ]
+  },
+  {
+    "id": "i2",
+    "text": "I didn't want to bother it.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 3.47,
+        "words_heard": 1.0,
+        "heard": "I didn't want to bother it.",
+        "gen_s": 4.5
+      }
+    ]
+  },
+  {
+    "id": "i10",
+    "text": "It just can't tell you what's missing. It can only tell you that the call is over.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 4.8,
+        "words_heard": 1.0,
+        "heard": "It just can't tell you what's missing.  It can only tell you that the call is over.",
+        "gen_s": 4.5
+      }
+    ]
+  },
+  {
+    "id": "j7",
+    "text": "And if somebody ever gives you ten days to teach a machine your job, teach it the job.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 4.4,
+        "words_heard": 0.889,
+        "heard": "And if somebody ever gives you 10 days to teach a machine your job, teach at the job.",
+        "gen_s": 4.3
+      }
+    ]
+  }
+]
