@@ -4,6 +4,8 @@
 **TEN DAYS | An Animated Short Film** (channel format, 25 Dec)
 Direct alternative, for an A/B title test: **She Had Ten Days to Train the AI That Replaced Her**
 
+Situation title (30 Dec research, `whyforia-core/research/title-psychology.md`: titles that tell the whole situation did 27–106k on a 463-subscriber channel, labels did 1–3k): **She Trained the AI That Took Her Job. She Left One Thing Out. | An Animated Short Film**
+
 ## Thumbnail
 `thumbnails/ep012/A_teach_me.jpg` (recommended: "TEACH ME."), `B_not_this.jpg` ("NOT THIS PART.")
 
