@@ -27,7 +27,7 @@ CHAPTERS
 7:32 Her price
 
 WHAT IT IS BASED ON
-[S1] Commonwealth Bank of Australia cut 45 customer service jobs after introducing a voice bot, then reversed the decision and said it had been a mistake: Bloomberg, 21 August 2025
+[S1] Commonwealth Bank of Australia cut 45 customer service jobs after introducing a voice bot, then reversed the decision and said it had been a mistake: Bloomberg, 21 August 2025. The quote on the card is from one of those 45 employees, as reported by ITPro, 2025
 [S2] 35% of 4,000 knowledge workers in four countries said they hold back what they know for fear of being replaced: Adaptavist survey, reported by Fast Company, 2026
 [S3] About two thirds of companies that made AI-driven cuts had already started rehiring: Careerminds survey of 600 HR leaders, February 2026
 

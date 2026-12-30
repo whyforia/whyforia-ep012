@@ -24,6 +24,11 @@ def split(c,t,left,right,a,b):
     for i,(fn,q) in enumerate(((left,0),(right,968))):
         c.save(); c.rectangle(q,0,952,H); c.clip(); c.translate(q,0); fn(c); c.restore()
     c.rectangle(948,0,24,H); rgba(c,INK); c.fill()
+def emptychair(c,x,y,s,col="4B5A6E",hs=True):
+    """the real employee is never drawn: her chair and her headset stand for her"""
+    c.save(); c.translate(x,y); c.scale(s,s); line(c,0,-130,0,-40,INK,26); [line(c,0,-40,k,0,INK,20) for k in(-110,110)]; line(c,0,-200,0,-160,INK,30); rrect(c,-120,-430,240,250,30); fillstroke(c,hexc(col),11); rrect(c,-140,-190,280,60,20); fillstroke(c,mix(hexc(col),INK,.15),10)
+    if hs: c.new_path(); c.arc(0,-400,92,math.pi*1.02,math.pi*1.98); outline(c,24); c.stroke(); c.new_path(); c.arc(0,-400,92,math.pi*1.02,math.pi*1.98); rgba(c,hexc("8A93B8")); c.set_line_width(13); c.stroke(); [ (rrect(c,q*92-24,-412,48,84,20),fillstroke(c,hexc("2B3350"),8)) for q in(-1,1)]
+    c.restore()
 def callroom(c,col,col2): grad(c,hexc(col),hexc(col2),0,H)
 # ------------------------------------------------------------------------------------------------ a
 @shot("a0",0)
@@ -138,13 +143,13 @@ def _(c,t,d): grad(c,hexc("8FD0F5"),hexc("FFE9C0"),0,860); c.rectangle(0,860,W,2
 @shot("d1",1)
 def _(c,t,d): G(c,"33406A","1E2A4A"); u=e(t,d*.3,d*.8); people_grid(c,45,15,210,300,107,190,40,lambda i:mix(WHITE,CORAL,clamp(u*45-i))); Tt(c,"45 JOBS",960,960,210,CORAL)
 @shot("d2")
-def _(c,t,d): G(c,"C9BBA0","A8977A"); person(c,"teller",560,1220,.98,mood="flat",look=(.5,.2),t=t); headset(c,"teller",560,1220,.98); desk(c); monitor(c,1240,772,1.05,lambda c,x,y,w,h,t: (c.rectangle(x,y,w,h),rgba(c,hexc("22304E")),c.fill(),[ (rrect(c,x+(24 if i%2==0 else 170),y+24+i*82,340,62,20),rgba(c,hexc("4F7CAC") if i%2==0 else MINT),c.fill(),line(c,x+(56 if i%2==0 else 202),y+56+i*82,x+(56 if i%2==0 else 202)+190+(i*41)%80,y+56+i*82,WHITE,12)) for i in range(min(4,1+int(t*1.6)))]),t)
+def _(c,t,d): G(c,"C9BBA0","A8977A"); emptychair(c,560,1090,1.25); desk(c); monitor(c,1240,772,1.05,lambda c,x,y,w,h,t: (c.rectangle(x,y,w,h),rgba(c,hexc("22304E")),c.fill(),[ (rrect(c,x+(24 if i%2==0 else 170),y+24+i*82,340,62,20),rgba(c,hexc("4F7CAC") if i%2==0 else MINT),c.fill(),line(c,x+(56 if i%2==0 else 202),y+56+i*82,x+(56 if i%2==0 else 202)+190+(i*41)%80,y+56+i*82,WHITE,12)) for i in range(min(4,1+int(t*1.6)))]),t)
 @shot("d2",1)
 def _(c,t,d): G(c,"4B5A6E","333E50"); Tt(c,"25 YEARS",960,300,250,WHITE); [ (rrect(c,240+i*58,500,46,300 if i<24 else 300,6),fillstroke(c,hexc("DCE5EE") if i<19 else SUN,7)) for i in range(25)]; Tt(c,"TEACHING THE CHATBOT",1500,900,84,SUN)
 @shot("d3")
-def _(c,t,d): u=e(t,0,.5); G(c,"22304E","14213D"); person(c,"teller",470,1500,1.18,mood="sad",look=(.4,.1),t=t); rrect(c,860,210,900,520,30); fillstroke(c,WHITE,13); [Tt(c,s,1310,340+i*130,112,NAV_ if i<2 else CORAL) for i,s in enumerate(("“I WAS TRAINING","A CHATBOT THAT","TOOK MY JOB.”"))]
+def _(c,t,d): u=e(t,0,.5); G(c,"22304E","14213D"); glowc(c,450,560,520,SUN,.22+.05*math.sin(t*3)); c.rectangle(0,900,W,200); fillstroke(c,hexc("1B2742"),8); emptychair(c,450,960,1.5); rrect(c,860,210,900,520,30); fillstroke(c,WHITE,13); [Tt(c,s,1310,340+i*130,112,NAV_ if i<2 else CORAL) for i,s in enumerate(("“I WAS TRAINING","A CHATBOT THAT","TOOK MY JOB.”"))]
 @shot("d3",1)
-def _(c,t,d): G(c,"33406A","1E2A4A"); sm(c,t,1330,960,2.0,False,"flat"); person(c,"teller",560,1360,1.05,mood="sad",look=(.7,-.05),t=t)
+def _(c,t,d): G(c,"33406A","1E2A4A"); sm(c,t,1330,960,2.0,False,"flat"); emptychair(c,560,960,1.5)
 @shot("d4")
 def _(c,t,d): G(c,"BFD0D6","8FA6B2"); y=D["joan"]["h"]*1.72+70; face(c,"joan",t,"flat",(0,0),y=y,s=1.72); headset(c,"joan",960,y,1.72)
 @shot("d4",1)
@@ -329,7 +334,7 @@ def _(c,t,d): split(c,t,lambda c:(callroom(c,"22304E","33406A"),person(c,"danoc"
 @shot("i6")
 def _(c,t,d): u=e(t,d*.35,d*.6); wall(c,hexc("6E6A8E"),hexc("77739A")); floor(c,hexc("6A4E42")); rrect(c,420,520,1080,60,8); fillstroke(c,WOOD,12); notebook(c,960,512-200*.95,.95,0); [ (rrect(c,540+i*70,512-(260,230,280)[i%3],58,(260,230,280)[i%3],4),fillstroke(c,hexc(q),8)) for i,q in enumerate(("2F6E86","A8483C","5B6B3A"))]; [ (rrect(c,1190+i*70,512-(240,280,250)[i%3],58,(240,280,250)[i%3],4),fillstroke(c,hexc(q),8)) for i,q in enumerate(("8E4A5A","4F7CAC","C9A06A"))]; person(c,"joan",960,1560,1.0,mood="smile",look=(0,-.6),t=t)
 @shot("i7")
-def _(c,t,d): grad(c,hexc("F2A66B"),hexc("FFE3B0"),0,860); c.rectangle(0,860,W,220); rgba(c,hexc("C9A06A")); c.fill(); line(c,0,860,W,860,INK,8); bank(c,620,860,.90); say(c,1400,170,"WE GOT IT WRONG",110,h=170,tail=-1); person(c,"teller",1330,1050,.66,mood="flat",look=(-.5,-.1),t=t)
+def _(c,t,d): grad(c,hexc("F2A66B"),hexc("FFE3B0"),0,860); c.rectangle(0,860,W,220); rgba(c,hexc("C9A06A")); c.fill(); line(c,0,860,W,860,INK,8); bank(c,620,860,.90); say(c,1440,300,"WE GOT IT WRONG",120,h=190,tail=-1)
 @shot("i7",1)
 def _(c,t,d): G(c,"33406A","1E2A4A"); u=e(t,.1,d*.7); people_grid(c,45,15,210,300,107,190,40,lambda i:mix(CORAL,MINT,clamp(u*45-i))); Tt(c,"45 OFFERED BACK",960,960,190,MINT)
 @shot("i8")
