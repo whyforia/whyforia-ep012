@@ -16,15 +16,15 @@ Joan, Dan, Greg, Mrs. Pell, Sunny and Harbor Heating are invented. The animation
 
 CHAPTERS
 0:00 The trainee
-0:36 The job
-1:29 The easy part
-2:13 A real address
-3:01 Tuesday, ten past ten
-3:54 Not in the manual
-4:36 The yellow notebook
-5:34 The storm
+0:38 The job
+1:31 The easy part
+2:15 A real address
+3:03 Tuesday, ten past ten
+3:55 Not in the manual
+4:37 The yellow notebook
+5:33 The storm
 6:35 Page seven
-7:32 Her price
+7:31 Her price
 
 WHAT IT IS BASED ON
 [S1] Commonwealth Bank of Australia cut 45 customer service jobs after introducing a voice bot, then reversed the decision and said it had been a mistake: Bloomberg, 21 August 2025. The quote on the card is from one of those 45 employees, as reported by ITPro, 2025
