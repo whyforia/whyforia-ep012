@@ -1,0 +1,1721 @@
+[
+ {
+  "id": "a0",
+  "text": "On a Thursday, at nine o'clock, Joan got a trainee.",
+  "dur": 3.47,
+  "both_missed": [
+   "o'clock"
+  ],
+  "extra_both": [
+   "'clock",
+   "o"
+  ],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.16,
+  "tail_cut": false,
+  "wps": 2.88,
+  "heard": {
+   "large-v3": "on a thursday at nine o 'clock joan got a trainee",
+   "medium.en": "on a thursday at nine o 'clock joan got a trainee"
+  },
+  "ok": false
+ },
+ {
+  "id": "a1",
+  "text": "The trainee didn't take off its coat. It didn't have a coat. It didn't have a chair, either.",
+  "dur": 5.07,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.72,
+  "tail_cut": false,
+  "wps": 3.55,
+  "heard": {
+   "large-v3": "the trainee didn't take off its coat it didn't have a coat it didn't have a chair either",
+   "medium.en": "the trainee didn't take off its coat it didn't have a coat it didn't have a chair either"
+  },
+  "ok": true
+ },
+ {
+  "id": "a2",
+  "text": "Good morning, Joan! I'm Sunny. I'm so excited to learn from you.",
+  "dur": 3.87,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.2,
+  "tail_cut": false,
+  "wps": 3.1,
+  "heard": {
+   "large-v3": "good morning joan i'm sunny i'm so excited to learn from you",
+   "medium.en": "good morning joan i'm sunny i'm so excited to learn from you"
+  },
+  "ok": true
+ },
+ {
+  "id": "a3",
+  "text": "What happens when you've learned it?",
+  "dur": 2.33,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.58,
+  "heard": {
+   "large-v3": "what happens when you've learned it",
+   "medium.en": "what happens when you've learned it"
+  },
+  "ok": true
+ },
+ {
+  "id": "a4",
+  "text": "Great question! I don't have information about that.",
+  "dur": 4.2,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.38,
+  "tail_cut": false,
+  "wps": 1.9,
+  "heard": {
+   "large-v3": "great question i don't have information about that",
+   "medium.en": "great question i don't have information about that"
+  },
+  "ok": true
+ },
+ {
+  "id": "a5",
+  "text": "Joan did. She'd read the email. She had ten days to teach a machine her job. On the tenth day, it would be the machine's job.",
+  "dur": 7.67,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [
+   "10"
+  ],
+  "closed": true,
+  "pause_max": 0.62,
+  "tail_cut": false,
+  "wps": 3.39,
+  "heard": {
+   "large-v3": "joan did she'd read the email she had ten days to teach a machine her job on the tenth day it would be the machine's job",
+   "medium.en": "joan did she'd read the email she had ten days to teach a machine her job on the tenth day it would be the machine's job"
+  },
+  "ok": false
+ },
+ {
+  "id": "a6",
+  "text": "So this is the story of ten days. And of the one thing she decided not to teach it.",
+  "dur": 4.73,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [
+   "10"
+  ],
+  "closed": true,
+  "pause_max": 0.22,
+  "tail_cut": false,
+  "wps": 4.02,
+  "heard": {
+   "large-v3": "so this is the story of ten days and of the one thing she decided not to teach it",
+   "medium.en": "so this is the story of ten days and of the one thing she decided not to teach it"
+  },
+  "ok": false
+ },
+ {
+  "id": "b0",
+  "text": "Joan answers the phone for a heating company, in a town where winter lasts five months.",
+  "dur": 4.93,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.25,
+  "heard": {
+   "large-v3": "joan answers the phone for a heating company in a town where winter lasts five months",
+   "medium.en": "joan answers the phone for a heating company in a town where winter lasts five months"
+  },
+  "ok": true
+ },
+ {
+  "id": "b1",
+  "text": "She's fifty-eight. She's been on that phone for twenty-four years.",
+  "dur": 3.87,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.8,
+  "tail_cut": false,
+  "wps": 3.1,
+  "heard": {
+   "large-v3": "she's fifty eight she's been on that phone for twenty four years",
+   "medium.en": "she's fifty eight she's been on that phone for twenty four years"
+  },
+  "ok": true
+ },
+ {
+  "id": "b2",
+  "text": "People call when it's cold. So nobody has ever called her in a good mood.",
+  "dur": 4.4,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.52,
+  "tail_cut": false,
+  "wps": 3.41,
+  "heard": {
+   "large-v3": "people call when it's cold so nobody has ever called her in a good mood",
+   "medium.en": "people call when it's cold so nobody has ever called her in a good mood"
+  },
+  "ok": true
+ },
+ {
+  "id": "b3",
+  "text": "Harbor Heating, this is Joan. Okay. Okay. Is there a red light on it, or a green light?",
+  "dur": 8.07,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.66,
+  "tail_cut": false,
+  "wps": 2.23,
+  "heard": {
+   "large-v3": "harbor heating this is joan okay okay is there a red light on it or a green light",
+   "medium.en": "harbour heating this is joan okay okay is there a red light on it or a green light"
+  },
+  "ok": true
+ },
+ {
+  "id": "b4",
+  "text": "She knows every boiler in the county by its sound. She makes people hold the phone against it.",
+  "dur": 5.47,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 1.16,
+  "tail_cut": false,
+  "wps": 3.29,
+  "heard": {
+   "large-v3": "she knows every boiler in the county by its sound she makes people hold the phone against it",
+   "medium.en": "she knows every boiler in the county by its sound she makes people hold the phone against it"
+  },
+  "ok": false
+ },
+ {
+  "id": "b5",
+  "text": "That's your pump, love. Hit it. No, harder than that.",
+  "dur": 4.73,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.76,
+  "tail_cut": false,
+  "wps": 2.11,
+  "heard": {
+   "large-v3": "that's your pump love hit it no harder than that",
+   "medium.en": "that's your pump love hit it no harder than that"
+  },
+  "ok": true
+ },
+ {
+  "id": "b6",
+  "text": "Next to her sits Dan. He's twenty-four. He was hired to plug things in.",
+  "dur": 4.47,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.6,
+  "tail_cut": false,
+  "wps": 3.36,
+  "heard": {
+   "large-v3": "next to her sits dan he's twenty four he was hired to plug things in",
+   "medium.en": "next to her sits dan he's twenty four he was hired to plug things in"
+  },
+  "ok": true
+ },
+ {
+  "id": "b7",
+  "text": "This month, he plugged in Sunny.",
+  "dur": 2.07,
+  "both_missed": [
+   "sunny"
+  ],
+  "extra_both": [
+   "sonny"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 0.36,
+  "tail_cut": false,
+  "wps": 2.9,
+  "heard": {
+   "large-v3": "this month he plugged in sonny",
+   "medium.en": "this month he plugged in sonny"
+  },
+  "ok": false
+ },
+ {
+  "id": "b8",
+  "text": "I didn't know it was for you, Joan. I swear. They said it was for the weekends.",
+  "dur": 6.53,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 1.36,
+  "tail_cut": false,
+  "wps": 2.6,
+  "heard": {
+   "large-v3": "i didn't know it was for you joan i swear they said it was for the weekends",
+   "medium.en": "i didn't know it was for you joan i swear they said it was for the weekends"
+  },
+  "ok": false
+ },
+ {
+  "id": "b9",
+  "text": "Eat your sandwich, Dan.",
+  "dur": 3.0,
+  "both_missed": [],
+  "extra_both": [
+   "on"
+  ],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.32,
+  "tail_cut": false,
+  "wps": 1.33,
+  "heard": {
+   "large-v3": "eat your sandwich dan on",
+   "medium.en": "eat your sandwich dan on"
+  },
+  "ok": false
+ },
+ {
+  "id": "c0",
+  "text": "Day one. She taught it the easy things. Bills. Moving house. The red light.",
+  "dur": 5.33,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.76,
+  "tail_cut": false,
+  "wps": 2.63,
+  "heard": {
+   "large-v3": "day one she taught it the easy things bills moving house the red light",
+   "medium.en": "day one she taught at the easy things bills moving house the red light"
+  },
+  "ok": true
+ },
+ {
+  "id": "c1",
+  "text": "It learned them before her tea was cold.",
+  "dur": 2.33,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.43,
+  "heard": {
+   "large-v3": "it learned them before her tea was cold",
+   "medium.en": "it learned them before her tea was cold"
+  },
+  "ok": true
+ },
+ {
+  "id": "c2",
+  "text": "Day two. She taught it all forty-one error codes. It already knew them. It knew two that she didn't.",
+  "dur": 5.93,
+  "both_missed": [
+   "two"
+  ],
+  "extra_both": [
+   "too"
+  ],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.66,
+  "tail_cut": false,
+  "wps": 3.37,
+  "heard": {
+   "large-v3": "day two she taught it all forty one error codes it already knew them it knew too that she didn't",
+   "medium.en": "day two she taught it all forty one error codes it already knew them it knew too that she didn't"
+  },
+  "ok": false
+ },
+ {
+  "id": "c3",
+  "text": "And here's the honest part. Sunny was good.",
+  "dur": 2.67,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.46,
+  "tail_cut": false,
+  "wps": 3.0,
+  "heard": {
+   "large-v3": "and here's the honest part sunny was good",
+   "medium.en": "and here's the honest part sonny was good"
+  },
+  "ok": true
+ },
+ {
+  "id": "c4",
+  "text": "It picked up on the first ring. It picked up at three in the morning. It spoke Spanish, Polish, and Vietnamese.",
+  "dur": 6.73,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.88,
+  "tail_cut": false,
+  "wps": 3.12,
+  "heard": {
+   "large-v3": "it picked up on the first ring it picked up at three in the morning it spoke spanish polish and vietnamese",
+   "medium.en": "it picked up on the first ring it picked up at three in the morning it spoke spanish polish and vietnamese"
+  },
+  "ok": true
+ },
+ {
+  "id": "c5",
+  "text": "It never sighed. Joan had been sighing since about two thousand and four.",
+  "dur": 4.2,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.5,
+  "tail_cut": false,
+  "wps": 3.1,
+  "heard": {
+   "large-v3": "it never sighed joan had been sighing since about two thousand and four",
+   "medium.en": "it never sighed joan had been sighing since about two thousand and four"
+  },
+  "ok": true
+ },
+ {
+  "id": "c6",
+  "text": "On day three, it took two hundred calls. Joan's best day, ever, was ninety-one.",
+  "dur": 5.47,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.88,
+  "tail_cut": false,
+  "wps": 2.74,
+  "heard": {
+   "large-v3": "on day three it took two hundred calls joan's best day ever was ninety one",
+   "medium.en": "on day three it took two hundred calls joan's best day ever was ninety one"
+  },
+  "ok": true
+ },
+ {
+  "id": "c7",
+  "text": "This is amazing. Joan, isn't this amazing?",
+  "dur": 3.87,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.6,
+  "tail_cut": false,
+  "wps": 1.81,
+  "heard": {
+   "large-v3": "this is amazing joan isn't this amazing",
+   "medium.en": "this is amazing joan isn't this amazing"
+  },
+  "ok": true
+ },
+ {
+  "id": "c8",
+  "text": "It's very quick, Greg.",
+  "dur": 1.47,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.14,
+  "tail_cut": false,
+  "wps": 2.72,
+  "heard": {
+   "large-v3": "it's very quick greg",
+   "medium.en": "it's very quick greg"
+  },
+  "ok": true
+ },
+ {
+  "id": "d0",
+  "text": "This isn't a made-up problem. It has a real address.",
+  "dur": 3.53,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.62,
+  "tail_cut": false,
+  "wps": 3.12,
+  "heard": {
+   "large-v3": "this isn't a made up problem it has a real address",
+   "medium.en": "this isn't a made up problem it has a real address"
+  },
+  "ok": true
+ },
+ {
+  "id": "d1",
+  "text": "In twenty twenty-five, a big Australian bank said an AI voice bot could take its calls. It cut forty-five jobs.",
+  "dur": 6.93,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.56,
+  "tail_cut": false,
+  "wps": 3.17,
+  "heard": {
+   "large-v3": "in twenty twenty five a big australian bank said an ai voice bot could take its calls it cut forty five jobs",
+   "medium.en": "in twenty twenty five a big australian bank said an ai voicebot could take its calls it cut forty five jobs"
+  },
+  "ok": true
+ },
+ {
+  "id": "d2",
+  "text": "One of those people had worked there for twenty-five years. She had spent some of them teaching the chatbot what to say.",
+  "dur": 6.13,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.68,
+  "tail_cut": false,
+  "wps": 3.75,
+  "heard": {
+   "large-v3": "one of those people had worked there for twenty five years she had spent some of them teaching the chatbot what to say",
+   "medium.en": "one of those people had worked there for twenty five years she had spent some of them teaching the chatbot what to say"
+  },
+  "ok": true
+ },
+ {
+  "id": "d3",
+  "text": "She said she'd trained the thing that took her job. Without knowing it.",
+  "dur": 4.2,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 1.02,
+  "tail_cut": false,
+  "wps": 3.1,
+  "heard": {
+   "large-v3": "she said she'd trained the thing that took her job without knowing it",
+   "medium.en": "she said she'd trained the thing that took her job without knowing it"
+  },
+  "ok": false
+ },
+ {
+  "id": "d4",
+  "text": "Joan knew it. That's the difference. Joan was doing it with her eyes open, for ten working days.",
+  "dur": 6.07,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.66,
+  "tail_cut": false,
+  "wps": 2.97,
+  "heard": {
+   "large-v3": "joan knew it that's the difference joan was doing it with her eyes open for ten working days",
+   "medium.en": "joan knew it that's the difference joan was doing it with her eyes open for ten working days"
+  },
+  "ok": true
+ },
+ {
+  "id": "d5",
+  "text": "And if you're thinking, just don't teach it. Well. A third of office workers in one survey said they're already holding something back.",
+  "dur": 8.07,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 1.46,
+  "tail_cut": false,
+  "wps": 2.85,
+  "heard": {
+   "large-v3": "and if you're thinking just don't teach it well a third of office workers in one survey said they're already holding something back",
+   "medium.en": "and if you're thinking just don't teach it well a third of office workers in one survey said they're already holding something back"
+  },
+  "ok": false
+ },
+ {
+  "id": "d6",
+  "text": "Say you're sick. Say you forgot. Teach it wrong!",
+  "dur": 4.87,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 1.2,
+  "tail_cut": false,
+  "wps": 1.85,
+  "heard": {
+   "large-v3": "say you're sick say you forgot teach it wrong",
+   "medium.en": "say you're sick say you forgot teach it wrong"
+  },
+  "ok": false
+ },
+ {
+  "id": "d7",
+  "text": "And then who gets the wrong answer, Dan? Not Greg.",
+  "dur": 3.6,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.5,
+  "tail_cut": false,
+  "wps": 2.78,
+  "heard": {
+   "large-v3": "and then who gets the wrong answer dan not greg",
+   "medium.en": "and then who gets the wrong answer dan not greg"
+  },
+  "ok": true
+ },
+ {
+  "id": "e0",
+  "text": "Day four was a Tuesday. And on Tuesdays, at ten past ten, Mrs. Pell calls.",
+  "dur": 5.07,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [
+   "4"
+  ],
+  "closed": true,
+  "pause_max": 0.48,
+  "tail_cut": false,
+  "wps": 2.96,
+  "heard": {
+   "large-v3": "day four was a tuesday and on tuesdays at ten past ten mrs pell calls",
+   "medium.en": "day four was a tuesday and on tuesdays at ten past ten mrs pell calls"
+  },
+  "ok": false
+ },
+ {
+  "id": "e1",
+  "text": "Hello, dear. It's the boiler again.",
+  "dur": 4.2,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.6,
+  "tail_cut": false,
+  "wps": 1.43,
+  "heard": {
+   "large-v3": "hello dear it's the boiler again",
+   "medium.en": "hello dear it's the boiler again"
+  },
+  "ok": true
+ },
+ {
+  "id": "e10",
+  "text": "That was the first lie. It took her four days.",
+  "dur": 3.13,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.7,
+  "tail_cut": false,
+  "wps": 3.19,
+  "heard": {
+   "large-v3": "that was the first lie it took her four days",
+   "medium.en": "that was the first lie it took her four days"
+  },
+  "ok": true
+ },
+ {
+  "id": "e2",
+  "text": "Is it making the noise?",
+  "dur": 2.73,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.36,
+  "tail_cut": false,
+  "wps": 1.83,
+  "heard": {
+   "large-v3": "is it making the noise aye",
+   "medium.en": "is it making the noise i"
+  },
+  "ok": true
+ },
+ {
+  "id": "e3",
+  "text": "Oh, I couldn't say. It might be. How's your sister?",
+  "dur": 5.4,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.54,
+  "tail_cut": false,
+  "wps": 1.85,
+  "heard": {
+   "large-v3": "oh i couldn't say it might be how's your sister",
+   "medium.en": "oh i couldn't say it might be how's your sister"
+  },
+  "ok": true
+ },
+ {
+  "id": "e4",
+  "text": "There's nothing wrong with Mrs. Pell's boiler. There never has been. It's the best boiler in the county.",
+  "dur": 5.2,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.46,
+  "tail_cut": false,
+  "wps": 3.46,
+  "heard": {
+   "large-v3": "there's nothing wrong with mrs pell's boiler there never has been it's the best boiler in the county",
+   "medium.en": "there's nothing wrong with mrs pell's boiler there never has been it's the best boiler in the county"
+  },
+  "ok": true
+ },
+ {
+  "id": "e5",
+  "text": "They talked for eleven minutes. About a sister. About a bus that had changed its number. About soup.",
+  "dur": 6.4,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.84,
+  "tail_cut": false,
+  "wps": 2.81,
+  "heard": {
+   "large-v3": "they talked for eleven minutes about a sister about a bus that had changed its number about soup",
+   "medium.en": "they talked for eleven minutes about a sister about a bus that had changed its number about soup"
+  },
+  "ok": true
+ },
+ {
+  "id": "e6",
+  "text": "Then Joan wrote three words in the system. Checked. All fine.",
+  "dur": 3.87,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.46,
+  "tail_cut": false,
+  "wps": 2.84,
+  "heard": {
+   "large-v3": "then joan wrote three words in the system checked all fine",
+   "medium.en": "then joan wrote three words in the system checked all fine"
+  },
+  "ok": true
+ },
+ {
+  "id": "e7",
+  "text": "Joan? I'd like to learn from that call. What was the problem?",
+  "dur": 3.87,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.5,
+  "tail_cut": false,
+  "wps": 3.1,
+  "heard": {
+   "large-v3": "joan i'd like to learn from that call what was the problem",
+   "medium.en": "joan i'd like to learn from that call what was the problem"
+  },
+  "ok": true
+ },
+ {
+  "id": "e8",
+  "text": "Joan looked at the little light for a long time.",
+  "dur": 2.27,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 4.41,
+  "heard": {
+   "large-v3": "joan looked at the little light for a long time",
+   "medium.en": "joan looked at the little light for a long time"
+  },
+  "ok": true
+ },
+ {
+  "id": "e9",
+  "text": "Noise in the pipes. Comes and goes.",
+  "dur": 3.0,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.38,
+  "tail_cut": false,
+  "wps": 2.33,
+  "heard": {
+   "large-v3": "noise in the pipes comes and goes",
+   "medium.en": "noise in the pipes comes and goes"
+  },
+  "ok": true
+ },
+ {
+  "id": "f0",
+  "text": "After that, she started to notice them. The things that weren't in the manual.",
+  "dur": 4.2,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.8,
+  "tail_cut": false,
+  "wps": 3.33,
+  "heard": {
+   "large-v3": "after that she started to notice them the things that weren't in the manual",
+   "medium.en": "after that she started to notice them the things that weren't in the manual"
+  },
+  "ok": true
+ },
+ {
+  "id": "f1",
+  "text": "The man on Quarry Road who shouts. He shouts because he can't hear. You don't calm him down. You speak up.",
+  "dur": 7.07,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.58,
+  "tail_cut": false,
+  "wps": 2.97,
+  "heard": {
+   "large-v3": "the man on quarry road who shouts he shouts because he can't hear you don't calm him down you speak up",
+   "medium.en": "the man on quarry road who shouts he shouts because he can't hear you don't calm him down you speak up"
+  },
+  "ok": true
+ },
+ {
+  "id": "f2",
+  "text": "The girl who whispers, because the baby's finally asleep. You whisper back.",
+  "dur": 4.73,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 1.04,
+  "tail_cut": false,
+  "wps": 2.54,
+  "heard": {
+   "large-v3": "the girl who whispers because the baby's finally asleep you whisper back",
+   "medium.en": "the girl who whispers because the baby's finally asleep you whisper back"
+  },
+  "ok": false
+ },
+ {
+  "id": "f3",
+  "text": "The people who say, no rush. In this town, no rush means there's ice on the inside of the window.",
+  "dur": 5.67,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [
+   "no"
+  ],
+  "closed": true,
+  "pause_max": 0.5,
+  "tail_cut": false,
+  "wps": 3.53,
+  "heard": {
+   "large-v3": "the people who say no rush in this town no rush means there's ice on the inside of the window",
+   "medium.en": "the people who say no rush in this town no rush means there's ice on the inside of the window"
+  },
+  "ok": false
+ },
+ {
+  "id": "f4",
+  "text": "She'd never written any of it down. Nobody had ever asked.",
+  "dur": 3.73,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.76,
+  "tail_cut": false,
+  "wps": 2.95,
+  "heard": {
+   "large-v3": "she'd never written any of it down nobody had ever asked",
+   "medium.en": "she'd never written any of it down nobody had ever asked"
+  },
+  "ok": true
+ },
+ {
+  "id": "f5",
+  "text": "So that night, at the kitchen table, she wrote it down. In a yellow notebook. It took nineteen pages.",
+  "dur": 6.6,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.76,
+  "tail_cut": false,
+  "wps": 2.88,
+  "heard": {
+   "large-v3": "so that night at the kitchen table she wrote it down in a yellow notebook it took nineteen pages",
+   "medium.en": "so that night at the kitchen table she wrote it down in a yellow notebook it took nineteen pages"
+  },
+  "ok": true
+ },
+ {
+  "id": "f6",
+  "text": "And in the morning, she put it in her bag. And she kept the bag on her knees.",
+  "dur": 3.87,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.46,
+  "tail_cut": false,
+  "wps": 4.65,
+  "heard": {
+   "large-v3": "and in the morning she put it in her bag and she kept the bag on her knees",
+   "medium.en": "and in the morning she put it in her bag and she kept the bag on her knees"
+  },
+  "ok": true
+ },
+ {
+  "id": "g0",
+  "text": "Day eight. Sunny asked her about the bag.",
+  "dur": 2.8,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.54,
+  "tail_cut": false,
+  "wps": 2.86,
+  "heard": {
+   "large-v3": "day eight sunny asked her about the bag",
+   "medium.en": "day eight sunny asked her about the bag"
+  },
+  "ok": true
+ },
+ {
+  "id": "g1",
+  "text": "Joan, some of my calls end well, and the customers call back anyway. Am I missing something?",
+  "dur": 6.93,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.6,
+  "tail_cut": false,
+  "wps": 2.45,
+  "heard": {
+   "large-v3": "joan some of my calls end well and the customers call back anyway am i missing something",
+   "medium.en": "joan some of my calls end well and the customers call back anyway am i missing something"
+  },
+  "ok": true
+ },
+ {
+  "id": "g10",
+  "text": "No.",
+  "dur": 1.13,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 0.88,
+  "heard": {
+   "large-v3": "no",
+   "medium.en": "no"
+  },
+  "ok": true
+ },
+ {
+  "id": "g11",
+  "text": "She washed her mug. She took the plant. Twenty-four years fitted in one box, with room for the plant.",
+  "dur": 6.13,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.82,
+  "tail_cut": false,
+  "wps": 3.26,
+  "heard": {
+   "large-v3": "she washed her mug she took the plant twenty four years fitted in one box with room for the plant",
+   "medium.en": "she washed her mug she took the plant twenty four years fitted in one box with room for the plant"
+  },
+  "ok": true
+ },
+ {
+  "id": "g2",
+  "text": "It wasn't a trick. It really was asking. That made it worse.",
+  "dur": 3.8,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.34,
+  "tail_cut": false,
+  "wps": 3.16,
+  "heard": {
+   "large-v3": "it wasn't a trick it really was asking that made it worse",
+   "medium.en": "it wasn't a trick it really was asking that made it worse"
+  },
+  "ok": true
+ },
+ {
+  "id": "g3",
+  "text": "Don't. It's yours. It's the only thing they haven't got.",
+  "dur": 5.2,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.7,
+  "tail_cut": false,
+  "wps": 1.92,
+  "heard": {
+   "large-v3": "don't it's yours it's the only thing they haven't got",
+   "medium.en": "don't it's yours it's the only thing they haven't got"
+  },
+  "ok": true
+ },
+ {
+  "id": "g4",
+  "text": "He was right. If she kept it, they'd find out what she was worth.",
+  "dur": 3.87,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.44,
+  "tail_cut": false,
+  "wps": 3.62,
+  "heard": {
+   "large-v3": "he was right if she kept it they'd find out what she was worth",
+   "medium.en": "he was right if she kept it they'd find out what she was worth"
+  },
+  "ok": true
+ },
+ {
+  "id": "g5",
+  "text": "But somebody would have to be cold first, for them to find out.",
+  "dur": 3.53,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.68,
+  "heard": {
+   "large-v3": "but somebody would have to be cold first for them to find out",
+   "medium.en": "but somebody would have to be cold first for them to find out"
+  },
+  "ok": true
+ },
+ {
+  "id": "g6",
+  "text": "That's a rotten way to win an argument.",
+  "dur": 3.0,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.67,
+  "heard": {
+   "large-v3": "that's a rotten way to win an argument",
+   "medium.en": "that's a rotten way to win an argument"
+  },
+  "ok": true
+ },
+ {
+  "id": "g7",
+  "text": "Day ten. Joan went to see Greg. She put the notebook on his desk. And she kept her hand on it.",
+  "dur": 6.27,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.62,
+  "tail_cut": false,
+  "wps": 3.35,
+  "heard": {
+   "large-v3": "day ten joan went to see greg she put the notebook on his desk and she kept her hand on it",
+   "medium.en": "day ten joan went to see greg she put the notebook on his desk and she kept her hand on it"
+  },
+  "ok": true
+ },
+ {
+  "id": "g8",
+  "text": "This is the job. The other thing was just the phone.",
+  "dur": 3.13,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.38,
+  "tail_cut": false,
+  "wps": 3.51,
+  "heard": {
+   "large-v3": "this is the job the other thing was just the phone",
+   "medium.en": "this is the job the other thing was just the phone"
+  },
+  "ok": true
+ },
+ {
+  "id": "g9",
+  "text": "Can we scan it?",
+  "dur": 6.93,
+  "both_missed": [],
+  "extra_both": [
+   "can't",
+   "i",
+   "see"
+  ],
+  "low_both": [],
+  "closed": false,
+  "pause_max": 3.54,
+  "tail_cut": true,
+  "wps": 0.58,
+  "heard": {
+   "large-v3": "can we scan it i can't see",
+   "medium.en": "can we scan it i can't see"
+  },
+  "ok": false
+ },
+ {
+  "id": "h0",
+  "text": "For three weeks, the numbers were beautiful.",
+  "dur": 2.67,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.1,
+  "tail_cut": false,
+  "wps": 2.62,
+  "heard": {
+   "large-v3": "for three weeks the numbers were beautiful",
+   "medium.en": "for three weeks the numbers were beautiful"
+  },
+  "ok": true
+ },
+ {
+  "id": "h1",
+  "text": "Calls were shorter. Nobody waited. Greg made a slide with an arrow on it.",
+  "dur": 4.73,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.76,
+  "tail_cut": false,
+  "wps": 2.96,
+  "heard": {
+   "large-v3": "calls were shorter nobody waited greg made a slide with an arrow on it",
+   "medium.en": "calls were shorter nobody waited greg made a slide with an arrow on it"
+  },
+  "ok": true
+ },
+ {
+  "id": "h10",
+  "text": "Thirty-eight seconds. Resolved. A green tick.",
+  "dur": 3.27,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.64,
+  "tail_cut": false,
+  "wps": 2.14,
+  "heard": {
+   "large-v3": "thirty eight seconds resolved a green tick",
+   "medium.en": "thirty eight seconds resolved a green tick"
+  },
+  "ok": true
+ },
+ {
+  "id": "h11",
+  "text": "The next Tuesday, nobody called.",
+  "dur": 2.27,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.38,
+  "tail_cut": false,
+  "wps": 2.2,
+  "heard": {
+   "large-v3": "the next tuesday nobody called",
+   "medium.en": "the next tuesday nobody called"
+  },
+  "ok": true
+ },
+ {
+  "id": "h12",
+  "text": "Dan was looking at the screen. There was no red light. That's what frightened him. There was nothing on the screen at all.",
+  "dur": 6.87,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.72,
+  "tail_cut": false,
+  "wps": 3.35,
+  "heard": {
+   "large-v3": "dan was looking at the screen there was no red light that's what frightened him there was nothing on the screen at all",
+   "medium.en": "dan was looking at the screen there was no red light that's what frightened him there was nothing on the screen at all"
+  },
+  "ok": true
+ },
+ {
+  "id": "h2",
+  "text": "Then the storm came.",
+  "dur": 1.6,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.5,
+  "heard": {
+   "large-v3": "then the storm came",
+   "medium.en": "then the storm came"
+  },
+  "ok": true
+ },
+ {
+  "id": "h3",
+  "text": "Nine hundred calls in one night. Sunny answered every one of them. On the first ring.",
+  "dur": 5.27,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.76,
+  "tail_cut": false,
+  "wps": 3.04,
+  "heard": {
+   "large-v3": "nine hundred calls in one night sonny answered every one of them on the first ring",
+   "medium.en": "nine hundred calls in one night sunny answered every one of them on the first ring"
+  },
+  "ok": true
+ },
+ {
+  "id": "h4",
+  "text": "I understand there's no rush. I've booked you for Thursday!",
+  "dur": 3.87,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.44,
+  "tail_cut": false,
+  "wps": 2.58,
+  "heard": {
+   "large-v3": "i understand there's no rush i've booked you for thursday",
+   "medium.en": "i understand there's no rush i've booked you for thursday"
+  },
+  "ok": true
+ },
+ {
+  "id": "h5",
+  "text": "I'm sorry, I can't hear you. I'll end the call now.",
+  "dur": 3.0,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.32,
+  "tail_cut": false,
+  "wps": 3.67,
+  "heard": {
+   "large-v3": "i'm sorry i can't hear you i'll end the call now",
+   "medium.en": "i'm sorry i can't hear you i'll end the call now"
+  },
+  "ok": true
+ },
+ {
+  "id": "h6",
+  "text": "And on Tuesday, at ten past ten.",
+  "dur": 2.33,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [
+   "and"
+  ],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.0,
+  "heard": {
+   "large-v3": "and on tuesday at ten past ten",
+   "medium.en": "and on tuesday at ten past ten"
+  },
+  "ok": false
+ },
+ {
+  "id": "h7",
+  "text": "Hello, dear. It's the boiler again.",
+  "dur": 4.2,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.6,
+  "tail_cut": false,
+  "wps": 1.43,
+  "heard": {
+   "large-v3": "hello dear it's the boiler again",
+   "medium.en": "hello dear it's the boiler again"
+  },
+  "ok": true
+ },
+ {
+  "id": "h8",
+  "text": "Hi there! I've checked your boiler remotely, and it's working perfectly. Is there anything else I can help you with?",
+  "dur": 6.13,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.52,
+  "tail_cut": false,
+  "wps": 3.26,
+  "heard": {
+   "large-v3": "hi there i've checked your boiler remotely and it's working perfectly is there anything else i can help you with",
+   "medium.en": "hi there i've checked your boiler remotely and it's working perfectly is there anything else i can help you with"
+  },
+  "ok": true
+ },
+ {
+  "id": "h9",
+  "text": "No. No, I don't suppose there is.",
+  "dur": 3.53,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.54,
+  "tail_cut": false,
+  "wps": 1.98,
+  "heard": {
+   "large-v3": "no no i don't suppose there is",
+   "medium.en": "no no i don't suppose there is"
+  },
+  "ok": true
+ },
+ {
+  "id": "i0",
+  "text": "He drove there on his lunch break. He didn't know what he'd say. He took the soup.",
+  "dur": 4.2,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.5,
+  "tail_cut": false,
+  "wps": 4.05,
+  "heard": {
+   "large-v3": "he drove there on his lunch break he didn't know what he'd say he took the soup",
+   "medium.en": "he drove there on his lunch break he didn't know what he'd say he took the soup"
+  },
+  "ok": true
+ },
+ {
+  "id": "i1",
+  "text": "She was fine. She was in her coat, in her kitchen, by a perfect boiler.",
+  "dur": 4.4,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.54,
+  "tail_cut": false,
+  "wps": 3.41,
+  "heard": {
+   "large-v3": "she was fine she was in her coat in her kitchen by a perfect boiler",
+   "medium.en": "she was fine she was in her coat in her kitchen by a perfect boiler"
+  },
+  "ok": true
+ },
+ {
+  "id": "i10",
+  "text": "It just can't tell you what's missing. It can only tell you that the call is over.",
+  "dur": 4.53,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.9,
+  "tail_cut": false,
+  "wps": 3.75,
+  "heard": {
+   "large-v3": "it just can't tell you what's missing it can only tell you that the call is over",
+   "medium.en": "it just can't tell you what's missing it can only tell you that the call is over"
+  },
+  "ok": true
+ },
+ {
+  "id": "i2",
+  "text": "I didn't want to bother it.",
+  "dur": 3.0,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.0,
+  "heard": {
+   "large-v3": "i didn't want to bother it",
+   "medium.en": "i didn't want to bother it"
+  },
+  "ok": true
+ },
+ {
+  "id": "i3",
+  "text": "That night, Dan rang Joan.",
+  "dur": 2.33,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.24,
+  "tail_cut": false,
+  "wps": 2.15,
+  "heard": {
+   "large-v3": "that night dan rang joan",
+   "medium.en": "that night dan rang joan"
+  },
+  "ok": true
+ },
+ {
+  "id": "i4",
+  "text": "I need page seven.",
+  "dur": 2.0,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.0,
+  "heard": {
+   "large-v3": "i need page seven",
+   "medium.en": "i need page seven"
+  },
+  "ok": true
+ },
+ {
+  "id": "i5",
+  "text": "What happened to page seven?",
+  "dur": 2.33,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.15,
+  "heard": {
+   "large-v3": "what happened to page seven",
+   "medium.en": "what happened to page seven"
+  },
+  "ok": true
+ },
+ {
+  "id": "i6",
+  "text": "I don't know. You've got it.",
+  "dur": 2.53,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.64,
+  "tail_cut": false,
+  "wps": 2.37,
+  "heard": {
+   "large-v3": "i don't know you've got it",
+   "medium.en": "i don't know you've got it"
+  },
+  "ok": true
+ },
+ {
+  "id": "i7",
+  "text": "The bank had to call people too. It said it had got it wrong, and it offered the forty-five their jobs back.",
+  "dur": 6.27,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.68,
+  "tail_cut": false,
+  "wps": 3.67,
+  "heard": {
+   "large-v3": "the bank had to call people too it said it had got it wrong and it offered the forty five their jobs back",
+   "medium.en": "the bank had to call people too it said it had got it wrong and it offered the forty five their jobs back"
+  },
+  "ok": true
+ },
+ {
+  "id": "i8",
+  "text": "And it isn't only the bank. In twenty twenty-six, a survey asked six hundred HR managers who'd made cuts. Of the companies that cut jobs for AI, about two in three had already started hiring people again.",
+  "dur": 11.93,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.7,
+  "tail_cut": false,
+  "wps": 3.19,
+  "heard": {
+   "large-v3": "and it isn't only the bank in twenty twenty six a survey asked six hundred hr managers who'd made cuts of the companies that cut jobs for ai about two in three had already started hiring people again",
+   "medium.en": "and it isn't only the bank in twenty twenty six a survey asked six hundred hr managers who'd made cuts of the companies that cut jobs for ai about two in three had already started hiring people again"
+  },
+  "ok": true
+ },
+ {
+  "id": "i9",
+  "text": "That isn't everybody. Some jobs didn't come back. And some things, the machine really does do better.",
+  "dur": 5.53,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.5,
+  "tail_cut": false,
+  "wps": 3.07,
+  "heard": {
+   "large-v3": "that isn't everybody some jobs didn't come back and some things the machine really does do better",
+   "medium.en": "that isn't everybody some jobs didn't come back and some things the machine really does do better"
+  },
+  "ok": true
+ },
+ {
+  "id": "j0",
+  "text": "Greg rang on a Thursday. He used the word flexible four times.",
+  "dur": 4.07,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.74,
+  "tail_cut": false,
+  "wps": 2.95,
+  "heard": {
+   "large-v3": "greg rang on a thursday he used the word flexible four times",
+   "medium.en": "greg rang on a thursday he used the word flexible four times"
+  },
+  "ok": true
+ },
+ {
+  "id": "j1",
+  "text": "Three days a week. My price. And the machine works for me.",
+  "dur": 5.33,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.56,
+  "tail_cut": false,
+  "wps": 2.25,
+  "heard": {
+   "large-v3": "three days a week my price and the machine works for me",
+   "medium.en": "three days a week my price and the machine works for me"
+  },
+  "ok": true
+ },
+ {
+  "id": "j10",
+  "text": "Hello, Mrs. Pell. How's that terrible boiler?",
+  "dur": 4.33,
+  "both_missed": [],
+  "extra_both": [
+   "lie"
+  ],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.6,
+  "tail_cut": false,
+  "wps": 1.62,
+  "heard": {
+   "large-v3": "hello mrs pell how's that terrible boiler lie",
+   "medium.en": "hello mrs pell how's that terrible boiler lie"
+  },
+  "ok": false
+ },
+ {
+  "id": "j2",
+  "text": "So now, at nine o'clock, Joan has an assistant.",
+  "dur": 3.0,
+  "both_missed": [
+   "o'clock"
+  ],
+  "extra_both": [
+   "'clock",
+   "o"
+  ],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.22,
+  "tail_cut": false,
+  "wps": 3.0,
+  "heard": {
+   "large-v3": "so now at nine o 'clock joan has an assistant",
+   "medium.en": "so now at nine o 'clock joan has an assistant"
+  },
+  "ok": false
+ },
+ {
+  "id": "j3",
+  "text": "It does the bills. It does three in the morning. It does Polish.",
+  "dur": 3.87,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.5,
+  "tail_cut": true,
+  "wps": 3.36,
+  "heard": {
+   "large-v3": "it does the bills it does three in the morning it does polish",
+   "medium.en": "it does the bills it does three in the morning it does polish"
+  },
+  "ok": false
+ },
+ {
+  "id": "j4",
+  "text": "And when somebody shouts, or whispers, or says there's no rush, it says six words. She taught it those.",
+  "dur": 6.27,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.68,
+  "tail_cut": false,
+  "wps": 3.03,
+  "heard": {
+   "large-v3": "and when somebody shouts or whispers or says there's no rush it says six words she taught it those",
+   "medium.en": "and when somebody shouts or whispers or says there's no rush it says six words she taught it those"
+  },
+  "ok": true
+ },
+ {
+  "id": "j5",
+  "text": "Hold on. I'll get you Joan.",
+  "dur": 1.73,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.2,
+  "tail_cut": false,
+  "wps": 3.47,
+  "heard": {
+   "large-v3": "hold on i'll get you joan",
+   "medium.en": "hold on i'll get you joan"
+  },
+  "ok": true
+ },
+ {
+  "id": "j6",
+  "text": "On the shelf there's a yellow notebook. Dan is on page twenty-three. He's writing it now.",
+  "dur": 4.87,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.64,
+  "tail_cut": false,
+  "wps": 3.49,
+  "heard": {
+   "large-v3": "on the shelf there's a yellow notebook dan is on page twenty three he's writing it now",
+   "medium.en": "on the shelf there's a yellow notebook dan is on page twenty three he's writing it now"
+  },
+  "ok": true
+ },
+ {
+  "id": "j7",
+  "text": "And if somebody ever gives you ten days to teach a machine your job, teach it the job.",
+  "dur": 4.4,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.38,
+  "tail_cut": false,
+  "wps": 4.09,
+  "heard": {
+   "large-v3": "and if somebody ever gives you ten days to teach a machine your job teach it the job",
+   "medium.en": "and if somebody ever gives you ten days to teach a machine your job teach it the job"
+  },
+  "ok": true
+ },
+ {
+  "id": "j8",
+  "text": "Then write down the rest. In your own handwriting. Because the rest was never in the manual. The rest was you.",
+  "dur": 6.4,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.8,
+  "tail_cut": false,
+  "wps": 3.28,
+  "heard": {
+   "large-v3": "then write down the rest in your own handwriting because the rest was never in the manual the rest was you",
+   "medium.en": "then write down the rest in your own handwriting because the rest was never in the manual the rest was you"
+  },
+  "ok": true
+ },
+ {
+  "id": "j9",
+  "text": "It's Tuesday. It's ten past ten.",
+  "dur": 2.73,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.5,
+  "tail_cut": false,
+  "wps": 2.2,
+  "heard": {
+   "large-v3": "it's tuesday it's ten past ten",
+   "medium.en": "it's tuesday it's ten past ten"
+  },
+  "ok": true
+ }
+]
