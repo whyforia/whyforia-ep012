@@ -25,7 +25,7 @@ IDS = [l["id"] for l in LINES]
 # ------------------------------------------------------------------ pacing (gap AFTER the line, seconds)
 GAP = 0.9
 SECTION_GAP = 2.4
-GAPS = {'c5b': 1.6, 'g4b': 1.6, 'h1b': 1.6, 'i1b': 1.3, 'j6b': 1.6, 'a0': 1.0, 'a1': 1.1, 'a2': 1.1, 'a3': 1.4, 'a4': 1.2, 'a5': 1.6, 'b1': 1.0, 'b2': 0.45, 'b3': 0.7, 'b4': 1.1, 'b5': 1.6, 'b6': 1.2, 'b7': 1.4, 'b8': 1.5, 'b10': 2.6, 'c0': 1.4, 'c1': 1.4, 'c2': 1.6, 'c3': 1.3, 'c4': 2.0, 'c5': 1.4, 'c6': 1.5, 'c7': 2.6, 'd1': 1.3, 'd2': 1.0, 'd3': 0.6, 'd4': 0.6, 'd5': 1.4, 'd6': 1.4, 'd8': 1.6, 'd9': 1.4, 'e2': 1.7, 'e3': 1.2, 'e4': 1.8, 'e6': 1.3, 'f1': 1.2, 'f2': 1.4, 'f3': 1.6, 'f4': 0.8, 'f5': 1.5, 'f6': 1.6, 'g1': 1.0, 'g2': 0.9, 'g3': 1.6, 'g4': 1.8, 'g5': 1.4, 'g6': 1.8, 'g7': 1.4, 'g8': 1.0, 'g9': 1.2, 'g10': 1.0, 'g11': 1.1, 'g12': 0.9, 'h0': 1.3, 'h1': 1.5, 'h3': 1.7, 'h4': 1.0, 'h5': 1.4, 'h6': 1.8, 'i0': 1.4, 'i1': 1.4, 'i2': 1.4, 'i3': 1.7, 'i4': 1.4, 'j1': 1.4, 'j2': 1.0, 'j3': 0.6, 'j4': 1.2, 'j5': 1.8, 'j6': 1.7, 'j7': 1.5}
+GAPS = {'a1': 1.2, 'a2': 0.5, 'a3': 0.7, 'a4': 1.3, 'a5': 1.2, 'a6': 2.6, 'b2': 0.8, 'b3': 1.0, 'b4': 0.6, 'b5': 1.4, 'b7': 0.7, 'b8': 0.7, 'b9': 2.6, 'c1': 1.2, 'c3': 1.2, 'c5': 1.4, 'c6': 0.6, 'c7': 0.7, 'c8': 2.6, 'd3': 1.3, 'd5': 0.6, 'd6': 0.6, 'd7': 2.6, 'e0': 0.6, 'e1': 0.5, 'e2': 0.7, 'e3': 0.9, 'e4': 1.3, 'e6': 0.7, 'e7': 1.2, 'e8': 1.4, 'e9': 1.2, 'e10': 2.8, 'f3': 1.2, 'f4': 1.4, 'g0': 0.6, 'g1': 1.2, 'g2': 0.7, 'g3': 0.9, 'g5': 0.9, 'g6': 1.5, 'g7': 0.7, 'g8': 0.8, 'g9': 0.9, 'g10': 1.6, 'g11': 2.8, 'h2': 1.2, 'h3': 0.8, 'h4': 0.7, 'h5': 1.4, 'h6': 0.8, 'h7': 0.6, 'h8': 1.0, 'h9': 1.4, 'h10': 1.6, 'h11': 1.8, 'h12': 2.8, 'i1': 0.9, 'i2': 1.8, 'i3': 0.6, 'i4': 0.6, 'i5': 0.6, 'i6': 2.0, 'i10': 2.6, 'j0': 0.6, 'j1': 1.2, 'j4': 0.6, 'j5': 1.4, 'j8': 2.0, 'j9': 1.8}
 LEAD_IN = 1.6     # music alone before the first word
 TAIL = 14.0       # end screen (subscribe + next video)
 
@@ -34,15 +34,15 @@ TAIL = 14.0       # end screen (subscribe + next video)
 # Each moment = (first line, last line, layers {name: level}); fades in ~3 s, fades out ~4.5 s,
 # ends exactly with its last line. Moments never overlap (checked below). Everything else: voice only.
 MOMENTS = [
-    ("a0", "a3", dict(hum=.3, warm=.2)),         # the parked car, before we know
-    ("b4", "b7", dict(warm=.42)),                # yes in the driveway
-    ("c4", "c5", dict(hum=.32)),                 # only the bag came home
-    ("d9", "d10", dict(warm=.35)),               # choosing rooms from the car
-    ("g5", "g9", dict(hum=.42, pulse=.35)),      # the ice, the ladder
-    ("h3", "h6", dict(warm=.5)),                 # yellow under the dust
-    ("j5", "j8", dict(warm=.5)),                 # full again
+    ("a0", "a3", dict(hum=.3, warm=.2)),         # the trainee
+    ("b4", "b7", dict(warm=.38)),                # she knows every boiler
+    ("e4", "e6", dict(warm=.45)),                # eleven minutes about nothing
+    ("f5", "f6", dict(hum=.30)),                 # nineteen pages
+    ("h2", "h5", dict(hum=.42, pulse=.38)),      # the storm
+    ("h11", "h12", dict(hum=.36)),               # nobody called
+    ("j6", "j10", dict(warm=.5)),                # Tuesday
 ]
-BOOMS = ["a6", "c4", "g10"]
+BOOMS = ["a6", "h2", "h11"]
 WHOOSH = ["b0", "c0", "d0", "e0", "f0", "g0", "h0", "i0", "j0"]
 LAYERS = ("hum", "pulse", "warm")
 FADE_IN, FADE_OUT = 3.0, 4.5
