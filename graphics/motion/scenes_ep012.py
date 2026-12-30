@@ -26,8 +26,15 @@ def split(c,t,left,right,a,b):
     c.rectangle(948,0,24,H); rgba(c,INK); c.fill()
 def callroom(c,col,col2): grad(c,hexc(col),hexc(col2),0,H)
 # ------------------------------------------------------------------------------------------------ a
-@shot("a0")
-def _(c,t,d): u=e(t,.5,1.5); joandesk(c,t,"flat",(.35,.25),sun=False); sm(c,t,1070,772-900*(1-u) if False else 772,.86,False,"smile",on=u); [line(c,0,0,0,0,INK,1)]
+@shot("a0",0)
+def _(c,t,d):
+    grad(c,hexc("A9C0DC"),hexc("EEF3FA"),0,H); [ (rrect(c,x,y,w_,900,8),fillstroke(c,col,8)) for x,y,w_,col in((90,470,300,hexc("9FB0CC")),(1480,430,340,hexc("9FB0CC")))]; c.rectangle(0,850,W,300); fillstroke(c,hexc("F6FAFF"),8)
+    rrect(c,480,240,900,640,10); fillstroke(c,hexc("C9775A"),11); rrect(c,440,200,980,60,8); fillstroke(c,hexc("F6FAFF"),9); rrect(c,600,290,660,120,14); fillstroke(c,NAV_,9); Tt(c,"HARBOR HEATING",930,378,88,SUN)
+    for i in range(4):
+        q=570+i*205; lit=i==1; rrect(c,q,470,140,150,6); fillstroke(c,SUN if lit else hexc("6D86A8"),8); line(c,q+70,470,q+70,620,INK,5)
+    rrect(c,850,680,160,200,6); fillstroke(c,hexc("5A3A30"),9); circle(c,984,785,9,SUN,INK,4); circle(c,1240,740,70,WHITE,INK,8); a=-math.pi/2+t*.03; line(c,1240,740,1240+36*math.cos(math.pi),740+36*math.sin(math.pi),INK,10); line(c,1240,740,1240+50*math.cos(a),740+50*math.sin(a),INK,7); snowwin(c,t,110)
+@shot("a0",1)
+def _(c,t,d): u=e(t,.5,1.5); joandesk(c,t,"flat",(.35,.25),sun=False); sm(c,t,1070,772,.86,False,"smile",on=u)
 @shot("a1")
 def _(c,t,d): wall(c,hexc("BFD0D6"),hexc("C9D8DD")); floor(c,hexc("8A7466")); rrect(c,560,190,700,40,8); fillstroke(c,WOOD,10); [ (line(c,q,230,q,290,INK,18),circle(c,q,296,15,hexc("8A93A8"),INK,6)) for q in(660,860,1060,1180)]; rrect(c,585,296,150,420,40); fillstroke(c,hexc("A8483C"),11); line(c,660,310,660,706,mix(hexc("A8483C"),INK,.3),8); rrect(c,800,296,120,330,36); fillstroke(c,hexc("3A4A5E"),11); line(c,860,310,860,616,INK,7); Tt(c,"JOAN",660,160,56,NAV_); Tt(c,"DAN",860,160,56,NAV_); Tt(c,"SUNNY",1120,160,56,CORAL)
 @shot("a1",1)
