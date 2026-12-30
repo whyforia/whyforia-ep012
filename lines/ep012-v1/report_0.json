@@ -1,0 +1,213 @@
+[
+  {
+    "id": "a0",
+    "text": "On a Thursday, at nine o'clock, Joan got a trainee.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.47,
+        "words_heard": 0.9,
+        "heard": "On a Thursday at 9 o'clock, Joan got a trainee.",
+        "gen_s": 3.9
+      }
+    ]
+  },
+  {
+    "id": "b1",
+    "text": "She's fifty-eight. She's been on that phone for twenty-four years.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 3.87,
+        "words_heard": 0.667,
+        "heard": "She's 58. She's been on that phone for 24 years.",
+        "gen_s": 3.4
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 3.6,
+        "words_heard": 0.667,
+        "heard": "She's 58. She's been on that phone for 24 years.",
+        "gen_s": 3.2
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 3.53,
+        "words_heard": 0.667,
+        "heard": "She's 58. She's been on that phone for 24 years.",
+        "gen_s": 3.2
+      }
+    ]
+  },
+  {
+    "id": "b9",
+    "text": "Eat your sandwich, Dan.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.0,
+        "words_heard": 1.0,
+        "heard": "Eat your sandwich, Dan, on...",
+        "gen_s": 2.9
+      }
+    ]
+  },
+  {
+    "id": "c7",
+    "text": "This is amazing. Joan, isn't this amazing?",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.87,
+        "words_heard": 1.0,
+        "heard": "This is amazing.  Joan, isn't this amazing?",
+        "gen_s": 3.3
+      }
+    ]
+  },
+  {
+    "id": "d6",
+    "text": "Say you're sick. Say you forgot. Teach it wrong!",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.87,
+        "words_heard": 1.0,
+        "heard": "Say you're sick. Say you forgot. Teach it wrong.",
+        "gen_s": 3.8
+      }
+    ]
+  },
+  {
+    "id": "e6",
+    "text": "Then Joan wrote three words in the system. Checked. All fine.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.87,
+        "words_heard": 0.909,
+        "heard": "Then Joan wrote three words in the system, checked, or fine.",
+        "gen_s": 3.4
+      }
+    ]
+  },
+  {
+    "id": "f3",
+    "text": "The people who say, no rush. In this town, no rush means there's ice on the inside of the window.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.67,
+        "words_heard": 1.0,
+        "heard": "The people who say, no rush, in this town, no rush means there's ice on the inside of the window.",
+        "gen_s": 4.3
+      }
+    ]
+  },
+  {
+    "id": "g4",
+    "text": "He was right. If she kept it, they'd find out what she was worth.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.87,
+        "words_heard": 1.0,
+        "heard": "He was right. If she kept it, they'd find out what she was worth.",
+        "gen_s": 3.3
+      }
+    ]
+  },
+  {
+    "id": "h0",
+    "text": "For three weeks, the numbers were beautiful.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.67,
+        "words_heard": 0.857,
+        "heard": "For 3 weeks the numbers were beautiful.",
+        "gen_s": 2.7
+      }
+    ]
+  },
+  {
+    "id": "h8",
+    "text": "Hi there! I've checked your boiler remotely, and it's working perfectly. Is there anything else I can help you with?",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 6.13,
+        "words_heard": 1.0,
+        "heard": "Hi there, I've checked your boiler remotely and it's working perfectly.  Is there anything else I can help you with?",
+        "gen_s": 4.5
+      }
+    ]
+  },
+  {
+    "id": "i3",
+    "text": "That night, Dan rang Joan.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.33,
+        "words_heard": 1.0,
+        "heard": "That night, Dan rang Joan.",
+        "gen_s": 2.6
+      }
+    ]
+  },
+  {
+    "id": "j0",
+    "text": "Greg rang on a Thursday. He used the word flexible four times.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.07,
+        "words_heard": 1.0,
+        "heard": "Greg rang on a Thursday. He used the word flexible four times.",
+        "gen_s": 3.4
+      }
+    ]
+  },
+  {
+    "id": "j8",
+    "text": "Then write down the rest. In your own handwriting. Because the rest was never in the manual. The rest was you.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 6.4,
+        "words_heard": 1.0,
+        "heard": "Then write down the rest, in your own handwriting.  Because the rest was never in the manual, the rest was you.",
+        "gen_s": 4.6
+      }
+    ]
+  }
+]
