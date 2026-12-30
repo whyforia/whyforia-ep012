@@ -1,0 +1,214 @@
+[
+  {
+    "id": "a3",
+    "text": "What happens when you've learned it?",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.33,
+        "words_heard": 1.0,
+        "heard": "What happens when you've learned it?",
+        "gen_s": 2.2
+      }
+    ]
+  },
+  {
+    "id": "b4",
+    "text": "She knows every boiler in the county by its sound. She makes people hold the phone against it.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.47,
+        "words_heard": 1.0,
+        "heard": "She knows every boiler in the county by its sound.  She makes people hold the phone against it.",
+        "gen_s": 3.5
+      }
+    ]
+  },
+  {
+    "id": "c2",
+    "text": "Day two. She taught it all forty-one error codes. It already knew them. It knew two that she didn't.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 5.93,
+        "words_heard": 0.8,
+        "heard": "Day 2. She taught it all 41 error codes. It already knew them. It knew 2 that she didn't.",
+        "gen_s": 3.9
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 6.2,
+        "words_heard": 0.8,
+        "heard": "Day 2. She taught it all 41 error codes. It already knew them. It knew 2 that she didn't.",
+        "gen_s": 3.8
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 6.0,
+        "words_heard": 0.75,
+        "heard": "They too she taught it all 41 error codes it already knew them it knew too that she didn't",
+        "gen_s": 3.7
+      }
+    ]
+  },
+  {
+    "id": "d1",
+    "text": "In twenty twenty-five, a big Australian bank said an AI voice bot could take its calls. It cut forty-five jobs.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 6.93,
+        "words_heard": 0.773,
+        "heard": "In 2025, a big Australian bank said an AI voice bot could take its calls.  It cut 45 jobs.",
+        "gen_s": 4.2
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 6.47,
+        "words_heard": 0.773,
+        "heard": "In 2025, a big Australian bank said an AI voice bot could take its calls.  It cut 45 jobs.",
+        "gen_s": 4.0
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 6.87,
+        "words_heard": 0.773,
+        "heard": "In 2025, a big Australian bank said an AI voice bot could take its calls.  It cut 45 jobs.",
+        "gen_s": 4.0
+      }
+    ]
+  },
+  {
+    "id": "e1",
+    "text": "Hello, dear. It's the boiler again.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.2,
+        "words_heard": 1.0,
+        "heard": "Hello, dear. It's the Boiler again.",
+        "gen_s": 3.0
+      }
+    ]
+  },
+  {
+    "id": "e9",
+    "text": "Noise in the pipes. Comes and goes.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.0,
+        "words_heard": 1.0,
+        "heard": "Noise in the pipes comes and goes",
+        "gen_s": 2.5
+      }
+    ]
+  },
+  {
+    "id": "f6",
+    "text": "And in the morning, she put it in her bag. And she kept the bag on her knees.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.87,
+        "words_heard": 1.0,
+        "heard": "And in the morning, she put it in her bag, and she kept the bag on her knees.",
+        "gen_s": 2.8
+      }
+    ]
+  },
+  {
+    "id": "g7",
+    "text": "Day ten. Joan went to see Greg. She put the notebook on his desk. And she kept her hand on it.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 6.27,
+        "words_heard": 0.905,
+        "heard": "10. Joan went to see Greg. She put the notebook on his desk, and she kept her hand on it.",
+        "gen_s": 3.4
+      }
+    ]
+  },
+  {
+    "id": "h3",
+    "text": "Nine hundred calls in one night. Sunny answered every one of them. On the first ring.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.27,
+        "words_heard": 0.875,
+        "heard": "900 calls in one night.  Sunny answered every one of them.  On the first ring.",
+        "gen_s": 3.3
+      }
+    ]
+  },
+  {
+    "id": "h11",
+    "text": "The next Tuesday, nobody called.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.27,
+        "words_heard": 1.0,
+        "heard": "The next Tuesday, nobody called.",
+        "gen_s": 2.0
+      }
+    ]
+  },
+  {
+    "id": "i6",
+    "text": "I don't know. You've got it.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.53,
+        "words_heard": 1.0,
+        "heard": "I don't know. You've got it.",
+        "gen_s": 2.1
+      }
+    ]
+  },
+  {
+    "id": "j3",
+    "text": "It does the bills. It does three in the morning. It does Polish.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.87,
+        "words_heard": 1.0,
+        "heard": "It does the bills. It does three in the morning. It does Polish.",
+        "gen_s": 2.8
+      }
+    ]
+  }
+]
