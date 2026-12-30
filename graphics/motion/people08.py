@@ -138,6 +138,22 @@ def hair(c, style, col, back=False, t=0.0):
             c.curve_to(-92, -20, -96, 0, -104, 20); c.close_path(); fs(c, col, 7)
             c.new_path(); c.move_to(-60, -118); c.curve_to(-20, -138, 30, -132, 70, -104); stroke(c, 4, INK, 0.3)
             c.new_path(); c.arc(96, -64, 10, 0, TAU); fs(c, hx("FF4F7A"), 4)   # hair tie peeking out
+    elif style in ("bob", "bun"):   # Joan: a full chin-length bob, parted on the side; Mrs. Pell: white hair up in a bun
+        if back:
+            if style == "bun":
+                c.new_path(); c.arc(0, -176, 52, 0, TAU); fs(c, col, 7); c.new_path(); c.arc(0, -172, 30, 3.5, 5.6); stroke(c, 4, INK, 0.3)
+                c.new_path(); c.move_to(-112, 40); c.curve_to(-140, -60, -80, -160, 0, -158); c.curve_to(80, -160, 140, -60, 112, 40); c.close_path(); fs(c, col, 6)
+            else:
+                q = 3 * math.sin(t * 1.7)
+                c.new_path(); c.move_to(-96, 128); c.curve_to(-150 + q, 140, -158, 20, -134, -60); c.curve_to(-110, -166, 110, -170, 134, -60)
+                c.curve_to(158, 20, 150 + q, 140, 96, 128); c.close_path(); fs(c, col, 7)
+        else:
+            c.new_path(); c.move_to(-110, 60 if style == "bob" else 24); c.curve_to(-134, -100, -50, -164, 14, -154); c.curve_to(92, -148, 132, -90, 110, 60 if style == "bob" else 24)
+            c.curve_to(104, 0, 100, -40, 84, -66); c.curve_to(50, -74, -6, -84, -34, -112); c.curve_to(-48, -78, -84, -62, -92, -30)
+            c.curve_to(-98, 0, -102, 30, -110, 60 if style == "bob" else 24); c.close_path(); fs(c, col, 7)
+            c.new_path(); c.move_to(-34, -112); c.curve_to(-10, -134, 40, -138, 76, -108); stroke(c, 4, INK, 0.3)
+            for sd in (-1, 1):
+                c.new_path(); c.arc(sd * 106, 82 if style == "bob" else 56, 9, 0, TAU); fs(c, hx("FFD23F"), 4)
     elif style == "mom":           # short grey bob with soft waves
         if back:
             c.new_path(); c.move_to(-112, 40); c.curve_to(-140, -60, -80, -160, 0, -158)
