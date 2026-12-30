@@ -1,0 +1,261 @@
+[
+  {
+    "id": "a2",
+    "text": "Good morning, Joan! I'm Sunny. I'm so excited to learn from you.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 4.07,
+        "words_heard": 1.0,
+        "heard": "Good morning, Joan. I'm Sunny. I'm so excited to learn from you.",
+        "gen_s": 2.8
+      }
+    ]
+  },
+  {
+    "id": "b3",
+    "text": "Harbor Heating, this is Joan. Okay. Okay. Is there a red light on it, or a green light?",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 6.33,
+        "words_heard": 1.0,
+        "heard": "Harbor heating, this is, Joan.  Okay, okay. Is there a red light on it? Or a green light?",
+        "gen_s": 3.7
+      }
+    ]
+  },
+  {
+    "id": "c1",
+    "text": "It learned them before her tea was cold.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 2.73,
+        "words_heard": 1.0,
+        "heard": "It learned them before her tea was cold.",
+        "gen_s": 2.3
+      }
+    ]
+  },
+  {
+    "id": "d0",
+    "text": "This isn't a made-up problem. It has a real address.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 3.73,
+        "words_heard": 1.0,
+        "heard": "This isn't a made-up problem. It has a real address.",
+        "gen_s": 2.7
+      }
+    ]
+  },
+  {
+    "id": "e0",
+    "text": "Day four was a Tuesday. And on Tuesdays, at ten past ten, Mrs. Pell calls.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": false,
+        "dur_s": 5.13,
+        "words_heard": 0.8,
+        "heard": "Day 4 was a Tuesday, and on Tuesdays, at 10 past 10, Mrs. Pell calls.",
+        "gen_s": 3.4
+      },
+      {
+        "seed": 147,
+        "ok": false,
+        "dur_s": 4.93,
+        "words_heard": 0.8,
+        "heard": "Day 4 was a Tuesday, and on Tuesdays at 10 past 10, Mrs Pell calls.",
+        "gen_s": 3.4
+      },
+      {
+        "seed": 247,
+        "ok": false,
+        "dur_s": 5.2,
+        "words_heard": 0.8,
+        "heard": "Day 4 was a Tuesday, and on Tuesdays at 10 past 10, Mrs Pell calls.",
+        "gen_s": 3.4
+      }
+    ]
+  },
+  {
+    "id": "e8",
+    "text": "Joan looked at the little light for a long time.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 2.73,
+        "words_heard": 1.0,
+        "heard": "Joan looked at the little light for a long time.",
+        "gen_s": 2.4
+      }
+    ]
+  },
+  {
+    "id": "f5",
+    "text": "So that night, at the kitchen table, she wrote it down. In a yellow notebook. It took nineteen pages.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 6.53,
+        "words_heard": 0.947,
+        "heard": "So that night at the kitchen table, she wrote it down in a yellow notebook. It took 19 pages",
+        "gen_s": 3.9
+      }
+    ]
+  },
+  {
+    "id": "g6",
+    "text": "That's a rotten way to win an argument.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": false,
+        "dur_s": 5.53,
+        "words_heard": 1.0,
+        "heard": "That's a rotten way to win an argument, like key A G A",
+        "gen_s": 3.5
+      },
+      {
+        "seed": 147,
+        "ok": true,
+        "dur_s": 3.2,
+        "words_heard": 1.0,
+        "heard": "That's a rotten way to win an argument.",
+        "gen_s": 2.6
+      }
+    ]
+  },
+  {
+    "id": "h2",
+    "text": "Then the storm came.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 1.27,
+        "words_heard": 1.0,
+        "heard": "Then the storm came.",
+        "gen_s": 1.8
+      }
+    ]
+  },
+  {
+    "id": "h10",
+    "text": "Thirty-eight seconds. Resolved. A green tick.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": false,
+        "dur_s": 3.2,
+        "words_heard": 0.714,
+        "heard": "38 seconds. Resolved. A green tick.",
+        "gen_s": 2.5
+      },
+      {
+        "seed": 147,
+        "ok": false,
+        "dur_s": 3.73,
+        "words_heard": 0.714,
+        "heard": "38 seconds. Resolved. A green tick.",
+        "gen_s": 2.8
+      },
+      {
+        "seed": 247,
+        "ok": false,
+        "dur_s": 3.2,
+        "words_heard": 0.714,
+        "heard": "38 seconds. Resolved. A green tick.",
+        "gen_s": 2.6
+      }
+    ]
+  },
+  {
+    "id": "i5",
+    "text": "What happened to page seven?",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": false,
+        "dur_s": 13.0,
+        "words_heard": 0.8,
+        "heard": "What happened to page 7?  Anection to page 7.  Freezer chirpin you four of  To chev and to page.  Fall to fudge.",
+        "gen_s": 6.4
+      },
+      {
+        "seed": 147,
+        "ok": false,
+        "dur_s": 0.53,
+        "words_heard": 0.2,
+        "heard": "What",
+        "gen_s": 1.5
+      },
+      {
+        "seed": 247,
+        "ok": false,
+        "dur_s": 3.6,
+        "words_heard": 0.8,
+        "heard": "What happened to page 7? The Feige.",
+        "gen_s": 2.7
+      }
+    ]
+  },
+  {
+    "id": "j2",
+    "text": "So now, at nine o'clock, Joan has an assistant.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 3.27,
+        "words_heard": 1.0,
+        "heard": "So now, at nine o'clock, Joan has an assistant.",
+        "gen_s": 2.6
+      }
+    ]
+  },
+  {
+    "id": "j10",
+    "text": "Hello, Mrs. Pell. How's that terrible boiler?",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": false,
+        "dur_s": 4.8,
+        "words_heard": 1.0,
+        "heard": "Hello, Mrs. Pell. How's that terrible boiler?  I have a boiler.",
+        "gen_s": 3.2
+      },
+      {
+        "seed": 147,
+        "ok": true,
+        "dur_s": 3.2,
+        "words_heard": 1.0,
+        "heard": "Hello, Mrs. Pell. How's that terrible boiler?",
+        "gen_s": 2.5
+      }
+    ]
+  }
+]
