@@ -1,0 +1,229 @@
+[
+  {
+    "id": "a1",
+    "text": "The trainee didn't take off its coat. It didn't have a coat. It didn't have a chair, either.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 5.07,
+        "words_heard": 1.0,
+        "heard": "The trainee didn't take off its coat. It didn't have a coat. It didn't have a chair either",
+        "gen_s": 3.0
+      }
+    ]
+  },
+  {
+    "id": "b2",
+    "text": "People call when it's cold. So nobody has ever called her in a good mood.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 4.2,
+        "words_heard": 1.0,
+        "heard": "People call when it's cold, so nobody has ever called her in a good mood.",
+        "gen_s": 2.6
+      }
+    ]
+  },
+  {
+    "id": "c0",
+    "text": "Day one. She taught it the easy things. Bills. Moving house. The red light.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 5.53,
+        "words_heard": 0.929,
+        "heard": "Day 1. She taught it the easy things, bills, moving house, the red light.",
+        "gen_s": 3.4
+      }
+    ]
+  },
+  {
+    "id": "c8",
+    "text": "It's very quick, Greg.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 2.33,
+        "words_heard": 1.0,
+        "heard": "It's very quick Greg. Greg",
+        "gen_s": 2.0
+      }
+    ]
+  },
+  {
+    "id": "d7",
+    "text": "And then who gets the wrong answer, Dan? Not Greg.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 3.67,
+        "words_heard": 1.0,
+        "heard": "And then who gets the wrong answer, Dan? Not Greg.",
+        "gen_s": 2.5
+      }
+    ]
+  },
+  {
+    "id": "e7",
+    "text": "Joan? I'd like to learn from that call. What was the problem?",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 3.73,
+        "words_heard": 1.0,
+        "heard": "Joan, I'd like to learn from that call. What was the problem?",
+        "gen_s": 2.5
+      }
+    ]
+  },
+  {
+    "id": "f4",
+    "text": "She'd never written any of it down. Nobody had ever asked.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 3.67,
+        "words_heard": 1.0,
+        "heard": "She'd never written any of it down. Nobody had ever asked.",
+        "gen_s": 2.5
+      }
+    ]
+  },
+  {
+    "id": "g5",
+    "text": "But somebody would have to be cold first, for them to find out.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 3.67,
+        "words_heard": 1.0,
+        "heard": "But somebody would have to be cold first, for them to find out.",
+        "gen_s": 2.6
+      }
+    ]
+  },
+  {
+    "id": "h1",
+    "text": "Calls were shorter. Nobody waited. Greg made a slide with an arrow on it.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 4.6,
+        "words_heard": 1.0,
+        "heard": "Calls were shorter. Nobody waited. Greg made a slide with an arrow on it.",
+        "gen_s": 2.9
+      }
+    ]
+  },
+  {
+    "id": "h9",
+    "text": "No. No, I don't suppose there is.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 5.07,
+        "words_heard": 1.0,
+        "heard": "No, no, I don't suppose there he is.",
+        "gen_s": 3.0
+      }
+    ]
+  },
+  {
+    "id": "i4",
+    "text": "I need page seven.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": false,
+        "dur_s": 5.53,
+        "words_heard": 1.0,
+        "heard": "I need page seven.  I need page seven.",
+        "gen_s": 3.2
+      },
+      {
+        "seed": 147,
+        "ok": false,
+        "dur_s": 7.07,
+        "words_heard": 1.0,
+        "heard": "I need page seven.  I need page seven.  I teed.",
+        "gen_s": 3.8
+      },
+      {
+        "seed": 247,
+        "ok": false,
+        "dur_s": 6.13,
+        "words_heard": 0.75,
+        "heard": "I need page 7.  Lead.  Page 7.",
+        "gen_s": 3.4
+      }
+    ]
+  },
+  {
+    "id": "j1",
+    "text": "Three days a week. My price. And the machine works for me.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": true,
+        "dur_s": 5.47,
+        "words_heard": 1.0,
+        "heard": "three days a week, my price, and the machine works for me.",
+        "gen_s": 3.2
+      }
+    ]
+  },
+  {
+    "id": "j9",
+    "text": "It's Tuesday. It's ten past ten.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 47,
+        "ok": false,
+        "dur_s": 2.67,
+        "words_heard": 0.667,
+        "heard": "It's Tuesday. It's 10 past 10.",
+        "gen_s": 2.2
+      },
+      {
+        "seed": 147,
+        "ok": false,
+        "dur_s": 2.73,
+        "words_heard": 0.667,
+        "heard": "It's Tuesday. It's 10 past 10.",
+        "gen_s": 2.2
+      },
+      {
+        "seed": 247,
+        "ok": false,
+        "dur_s": 2.33,
+        "words_heard": 0.667,
+        "heard": "It's Tuesday. It's 10 past 10.",
+        "gen_s": 2.0
+      }
+    ]
+  }
+]
